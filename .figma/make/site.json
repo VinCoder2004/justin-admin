@@ -1,0 +1,10 @@
+{
+  "description": "Manage and analyze Daily Moods Drinks sales, inventory, orders, and customers with an intuitive admin system tailored for beverage businesses.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
